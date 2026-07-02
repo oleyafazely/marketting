@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketting</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.hero{
+    background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #7c3aed);
+
+    color:white;
+    padding-top:80px;
+}
+
+.hero img{
+    max-width:100%;
+}
+
+.nav-link{
+    font-weight:500;
+}
+
+.btn-primary{
+    border:none;
+    border-radius:50px;
+    padding:12px 30px;
+}
+
+.feature-box{
+    padding:40px 25px;
+    border-radius:20px;
+    background:#fff;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.feature-box:hover{
+    transform:translateY(-10px);
+}
+
+.feature-icon{
+    font-size:50px;
+    color:#4f46e5;
+    margin-bottom:20px;
+}
+
+.about{
+    background:#f8f9fa;
+}
+
+.about h2{
+    font-size:42px;
+}
+
+.services{
+    background:#ffffff;
+}
+
+.service-card{
+    background:#fff;
+    padding:35px 25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+    height:100%;
+}
+
+.service-card:hover{
+    transform:translateY(-12px);
+}
+
+.service-card i{
+    font-size:55px;
+    color:#4f46e5;
+    margin-bottom:20px;
+}
+
+.service-card h4{
+    margin-bottom:15px;
+    font-weight:700;
+}
+
+.service-card p{
+    color:#6c757d;
+    margin-bottom:0;
+}
+.counter-section{
+    background:linear-gradient(
+        135deg,
+        #4f46e5,
+        #7c3aed
+    );
+    color:#fff;
+}
+
+.counter-box h2{
+    font-size:48px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.counter-box p{
+    font-size:18px;
+    margin:0;
+    opacity:.9;
+}
+.pricing{
+    background:#f8f9fa;
+}
+
+.price-card{
+    background:#fff;
+    padding:40px 30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.4s;
+    height:100%;
+}
+
+.price-card:hover{
+    transform:translateY(-10px);
+}
+
+.price-card h2{
+    font-size:50px;
+    font-weight:700;
+    color:#4f46e5;
+}
+
+.featured{
+    border:3px solid #4f46e5;
+}
+.testimonials{
+    background:#ffffff;
+}
+
+.testimonial-card{
+    background:#f8f9fa;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+    height:100%;
+    transition:.3s;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-8px);
+}
+
+.testimonial-card p{
+    font-style:italic;
+    color:#555;
+}
+
+.client{
+    display:flex;
+    align-items:center;
+    margin-top:20px;
+    gap:15px;
+}
+
+.client img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+}
+.blog{
+    background:#f8f9fa;
+}
+
+.blog-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+    height:100%;
+}
+
+.blog-card:hover{
+    transform:translateY(-10px);
+}
+
+.blog-card img{
+    height:220px;
+    width:100%;
+    object-fit:cover;
+}
+
+.blog-content{
+    padding:20px;
+}
+.footer{
+    background:#111827;
+}
+
+.footer a{
+    color:#d1d5db;
+    text-decoration:none;
+    display:block;
+    margin-bottom:8px;
+    transition:.3s;
+}
+
+.footer a:hover{
+    color:#4f46e5;
+    padding-left:5px;
+}
+
+.footer .form-control{
+    border:none;
+    border-radius:10px 0 0 10px;
+}
+
+.footer .btn{
+    border-radius:0 10px 10px 0;
+}
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold fs-2" href="#">
+            Marketting
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#service">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#pricing">Pricing</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+
+    <div class="container" id="home">
+
+        <div class="row align-items-center min-vh-100">
+
+            <div class="col-lg-6">
+
+                <h1 class="display-3 fw-bold">
+                    Creative Digital Agency
+                </h1>
+
+                <p class="lead text-muted my-4">
+                    We build modern websites and digital experiences
+                    using Bootstrap.
+                </p>
+
+                <a href="#" class="btn btn-primary btn-lg px-4">
+                    Get Started
+                </a>
+
+            </div>
+
+            <div class="col-lg-6 text-center">
+
+                <img src="./img/photo-1516321318423-f06f85e504b3.jfif"
+                     class="img-fluid rounded-4 shadow">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Features -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Our Features</h2>
+            <p class="text-muted">
+                We provide powerful solutions for your business.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-box text-center">
+                    <i class="fa-solid fa-code feature-icon"></i>
+                    <h4>Clean Code</h4>
+                    <p>
+                        Well structured and easy to customize code.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-box text-center">
+                    <i class="fa-solid fa-mobile-screen feature-icon"></i>
+                    <h4>Responsive Design</h4>
+                    <p>
+                        Perfect on desktop, tablet and mobile.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-box text-center">
+                    <i class="fa-solid fa-rocket feature-icon"></i>
+                    <h4>Fast Performance</h4>
+                    <p>
+                        Optimized for speed and user experience.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- About Section -->
+
+<section class="about py-5">
+
+    <div class="container" id="about">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <img src="./img/photo-1552664730-d307ca884978.jfif"
+                     class="img-fluid rounded-4 shadow"
+                     alt="About">
+            </div>
+
+            <div class="col-lg-6">
+
+                <span class="text-primary fw-bold">
+                    ABOUT US
+                </span>
+
+                <h2 class="fw-bold mt-3 mb-4">
+                    We Help Businesses Grow Faster
+                </h2>
+
+                <p class="text-muted">
+                    Our team creates modern digital solutions that help
+                    companies improve their online presence and achieve
+                    better results.
+                </p>
+
+                <div class="row mt-4">
+
+                    <div class="col-sm-6 mb-3">
+                        <h5>✔ Creative Design</h5>
+                    </div>
+
+                    <div class="col-sm-6 mb-3">
+                        <h5>✔ Modern Technology</h5>
+                    </div>
+
+                    <div class="col-sm-6 mb-3">
+                        <h5>✔ Fast Support</h5>
+                    </div>
+
+                    <div class="col-sm-6 mb-3">
+                        <h5>✔ SEO Friendly</h5>
+                    </div>
+
+                </div>
+
+                <a href="#" class="btn btn-primary mt-3">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Services -->
+
+<section class="services py-5">
+
+    <div class="container" id="service">
+
+        <div class="text-center mb-5">
+            <span class="text-primary fw-bold">
+                SERVICES
+            </span>
+
+            <h2 class="fw-bold mt-3">
+                What We Offer
+            </h2>
+
+            <p class="text-muted">
+                Professional solutions for modern businesses.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <h4>Web Development</h4>
+                    <p>
+                        Modern and responsive websites using latest technologies.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <i class="fa-solid fa-palette"></i>
+                    <h4>UI / UX Design</h4>
+                    <p>
+                        Beautiful and user-friendly interfaces.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h4>Digital Marketing</h4>
+                    <p>
+                        Grow your audience and increase conversions.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <i class="fa-solid fa-bullhorn"></i>
+                    <h4>Branding</h4>
+                    <p>
+                        Build a strong identity for your business.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h4>Security</h4>
+                    <p>
+                        Keep your data and systems protected.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <i class="fa-solid fa-headset"></i>
+                    <h4>Support</h4>
+                    <p>
+                        Fast and reliable customer assistance.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Counter Section -->
+
+<section class="counter-section py-5">
+
+    <div class="container">
+
+        <div class="row text-center g-4">
+
+            <div class="col-6 col-lg-3">
+                <div class="counter-box">
+                    <h2>850+</h2>
+                    <p>Projects</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="counter-box">
+                    <h2>1200+</h2>
+                    <p>Clients</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="counter-box">
+                    <h2>15+</h2>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="counter-box">
+                    <h2>50+</h2>
+                    <p>Awards</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Pricing Section -->
+
+<section class="pricing py-5">
+
+    <div class="container" id="pricing">
+
+        <div class="text-center mb-5">
+            <span class="text-primary fw-bold">PRICING</span>
+            <h2 class="fw-bold mt-3">Choose Your Plan</h2>
+            <p class="text-muted">
+                Flexible pricing for every business size.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+                <div class="price-card">
+                    <h4>Basic</h4>
+                    <h2>$19</h2>
+                    <p class="text-muted">Per Month</p>
+
+                    <ul class="list-unstyled my-4">
+                        <li>✔ 5 Projects</li>
+                        <li>✔ Email Support</li>
+                        <li>✔ Basic Analytics</li>
+                        <li>✔ 10 GB Storage</li>
+                    </ul>
+
+                    <a href="#" class="btn btn-outline-primary w-100">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="price-card featured">
+                    <span class="badge bg-primary mb-3">
+                        Popular
+                    </span>
+
+                    <h4>Professional</h4>
+                    <h2>$49</h2>
+                    <p class="text-muted">Per Month</p>
+
+                    <ul class="list-unstyled my-4">
+                        <li>✔ 25 Projects</li>
+                        <li>✔ Priority Support</li>
+                        <li>✔ Advanced Analytics</li>
+                        <li>✔ 50 GB Storage</li>
+                    </ul>
+
+                    <a href="#" class="btn btn-primary w-100">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="price-card">
+                    <h4>Enterprise</h4>
+                    <h2>$99</h2>
+                    <p class="text-muted">Per Month</p>
+
+                    <ul class="list-unstyled my-4">
+                        <li>✔ Unlimited Projects</li>
+                        <li>✔ 24/7 Support</li>
+                        <li>✔ Premium Analytics</li>
+                        <li>✔ Unlimited Storage</li>
+                    </ul>
+
+                    <a href="#" class="btn btn-outline-primary w-100">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Testimonials Section -->
+
+<section class="testimonials py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="text-primary fw-bold">TESTIMONIALS</span>
+            <h2 class="fw-bold mt-3">What Our Clients Say</h2>
+            <p class="text-muted">
+                Real feedback from our satisfied customers.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+                <div class="testimonial-card">
+                    <p>
+                        "Amazing service! The team delivered exactly what we wanted and more."
+                    </p>
+
+                    <div class="client">
+                        <img src="https://randomuser.me/api/portraits/women/1.jpg" alt="">
+                        <div>
+                            <h6>Sarah Khan</h6>
+                            <small class="text-muted">CEO, Company</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="testimonial-card">
+                    <p>
+                        "Very professional and fast delivery. Highly recommended!"
+                    </p>
+
+                    <div class="client">
+                        <img src="https://randomuser.me/api/portraits/men/2.jpg" alt="">
+                        <div>
+                            <h6>Ali Ahmad</h6>
+                            <small class="text-muted">Developer</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="testimonial-card">
+                    <p>
+                        "Great experience working with this team. Excellent design quality."
+                    </p>
+
+                    <div class="client">
+                        <img src="https://randomuser.me/api/portraits/women/3.jpg" alt="">
+                        <div>
+                            <h6>Nadia Ali</h6>
+                            <small class="text-muted">Designer</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Blog Section -->
+
+<section class="blog py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="text-primary fw-bold">BLOG</span>
+            <h2 class="fw-bold mt-3">Latest Articles</h2>
+            <p class="text-muted">
+                Read our latest news and updates.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6">
+                <div class="blog-card">
+                    <img src="./img/photo-1498050108023-c5249f4df085.jfif"
+                         class="img-fluid" alt="blog">
+
+                    <div class="blog-content">
+                        <small class="text-muted">June 30, 2026</small>
+                        <h5 class="mt-2">How to Build a Modern Website</h5>
+                        <p class="text-muted">
+                            Learn how to create responsive websites using Bootstrap.
+                        </p>
+                        <a href="#" class="text-primary fw-bold">Read More →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="blog-card">
+                    <img src="./img/photo-1498050108023-c5249f4df085.jfif"
+                         class="img-fluid" alt="blog">
+
+                    <div class="blog-content">
+                        <small class="text-muted">June 25, 2026</small>
+                        <h5 class="mt-2">UI/UX Design Trends</h5>
+                        <p class="text-muted">
+                            Explore the latest design trends in modern web apps.
+                        </p>
+                        <a href="#" class="text-primary fw-bold">Read More →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="blog-card">
+                    <img src="./img/photo-1498050108023-c5249f4df085.jfif"
+                         class="img-fluid" alt="blog">
+
+                    <div class="blog-content">
+                        <small class="text-muted">June 20, 2026</small>
+                        <h5 class="mt-2">Improve Your Business Online</h5>
+                        <p class="text-muted">
+                            Tips to grow your digital presence effectively.
+                        </p>
+                        <a href="#" class="text-primary fw-bold">Read More →</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer class="footer pt-5">
+
+    <div class="container" id="contact">
+
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+                <h3 class="fw-bold text-white">Marketting</h3>
+                <p class="text-light mt-3">
+                    We build modern and responsive websites for businesses
+                    around the world.
+                </p>
+            </div>
+
+            <div class="col-lg-2 col-6">
+                <h5 class="text-white">Links</h5>
+                <ul class="list-unstyled mt-3">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2 col-6">
+                <h5 class="text-white">Support</h5>
+                <ul class="list-unstyled mt-3">
+                    <li><a href="#">Help</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4">
+                <h5 class="text-white">Subscribe</h5>
+                <p class="text-light mt-3">
+                    Get the latest updates and news.
+                </p>
+
+                <div class="input-group mt-3">
+                    <input type="email" class="form-control" placeholder="Your Email">
+                    <button class="btn btn-primary">Send</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr class="mt-5 border-light">
+
+        <div class="text-center pb-3 text-light">
+            © 2026 Bootsland Clone. All rights reserved.
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
